@@ -17,21 +17,21 @@ logoFile = "assets/shulkersorter/icon.png"
 [[dependencies.shulkersorter]]
 modId = "minecraft"
 type = "required"
-versionRange = "[26.2,26.3)"
+versionRange = "[26.3,26.4)"
 ordering = "NONE"
 side = "BOTH"
 
 [[dependencies.shulkersorter]]
 modId = "neoforge"
 type = "required"
-versionRange = "[26.2.0.0-beta,)"
+versionRange = "[26.3.0.0-beta,)"
 ordering = "NONE"
 side = "BOTH"
 
 [[dependencies.shulkersorter]]
 modId = "architectury"
 type = "required"
-versionRange = "[21.0.2,)"
+versionRange = "[22.0.1,)"
 ordering = "AFTER"
 side = "BOTH"
 

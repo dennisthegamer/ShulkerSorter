@@ -19,7 +19,6 @@ import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.GameType;
 import com.mojang.blaze3d.platform.InputConstants;
-import org.lwjgl.glfw.GLFW;
 
 import java.util.List;
 import java.util.UUID;
@@ -33,8 +32,8 @@ public class SortKeybindHandler {
     public static void register() {
         sortKeybind = new KeyMapping(
                 "key.shulkersorter.sort",
-                InputConstants.Type.KEYSYM,
-                GLFW.GLFW_KEY_J,
+                InputConstants.Type.KEYBOARD,
+                InputConstants.KEY_J,
                 CATEGORY
         );
         KeyMappingRegistry.register(sortKeybind);
@@ -46,8 +45,8 @@ public class SortKeybindHandler {
         while (sortKeybind.consumeClick()) {
             if (client.player == null) continue;
 
-            boolean shiftHeld = InputConstants.isKeyDown(client.getWindow(), GLFW.GLFW_KEY_LEFT_SHIFT)
-                    || InputConstants.isKeyDown(client.getWindow(), GLFW.GLFW_KEY_RIGHT_SHIFT);
+            boolean shiftHeld = InputConstants.isKeyDown(InputConstants.KEY_LSHIFT)
+                    || InputConstants.isKeyDown(InputConstants.KEY_RSHIFT);
             if (shiftHeld) {
                 handleUndo(client);
                 continue;

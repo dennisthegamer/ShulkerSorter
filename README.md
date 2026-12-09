@@ -4,17 +4,29 @@ A Fabric and NeoForge mod that automatically sorts, merges and labels shulker bo
 
 ![Mod Loader](https://img.shields.io/badge/Mod%20Loader-Fabric%20%7C%20NeoForge-blue)
 ![License](https://img.shields.io/badge/License-MIT-yellow)
-![Version](https://img.shields.io/badge/Version-1.2.0-orange)
+![Version](https://img.shields.io/badge/Version-1.2.1-orange)
 
-## Supported Minecraft Versions
+## Compatibility
 
-| Branch | Minecraft | Java |
-|--------|-----------|------|
-| mc1.21.5 | 1.21 – 1.21.5 | 21+ |
-| mc1.21.6-1.21.8 | 1.21.6 – 1.21.8 | 21+ |
-| mc1.21.9-1.21.11 | 1.21.9 – 1.21.11 | 21+ |
-| mc26.1 | 26.1+ | 25+ |
-| mc26.2 | 26.2+ | 25+ |
+There is a separate download for every Minecraft version – pick the file that matches your game version and mod loader.
+
+| Minecraft | Fabric | NeoForge | Java |
+|---|:---:|:---:|:---:|
+| 26.4 | ✅ | ✅¹ | 25+ |
+| 26.3 | ✅ | ✅ | 25+ |
+| 26.2 | ✅ | ✅ | 25+ |
+| 26.1 – 26.1.2 | ✅ | 26.1.2 only | 25+ |
+| 1.21.9 – 1.21.11 | ✅ | ✅ | 21+ |
+| 1.21.6 – 1.21.8 | ✅ | ✅ | 21+ |
+| 1.21 – 1.21.5 | ✅ | ✅ | 21+ |
+
+¹ Requires NeoForge 26.4.0.0-beta or newer.
+
+- **Fabric API** – required on Fabric
+- **Architectury API** – required on all versions (both loaders) – use the build for your exact Minecraft version
+- **YACL** (YetAnotherConfigLib) – optional, adds the in-game config screen
+- **Mod Menu** – optional, Fabric only: opens the config screen from the mod list
+- **Server** – singleplayer and multiplayer creative work client-only; for multiplayer survival install it on both client and server
 
 ## Features
 
@@ -59,23 +71,15 @@ A Fabric and NeoForge mod that automatically sorts, merges and labels shulker bo
 
 ## Installation
 
-### Requirements
-- **Fabric:** [Fabric Loader](https://fabricmc.net/), [Fabric API](https://modrinth.com/mod/fabric-api) and [Architectury API](https://modrinth.com/mod/architectury-api)
-- **NeoForge:** [NeoForge](https://neoforged.net/) and [Architectury API](https://modrinth.com/mod/architectury-api)
-
-### Optional
-- [YACL](https://modrinth.com/mod/yacl) (for in-game configuration screen)
-- [Mod Menu](https://modrinth.com/mod/modmenu) (Fabric only — for accessing config via mod list; on NeoForge the config button in the mod list works out of the box)
-
 ### Steps
 1. Install your mod loader and the requirements listed above
-2. Download the latest `shulkersorter-fabric-1.2.0+mc26.2.jar` or `shulkersorter-neoforge-1.2.0+mc26.2.jar` from [Releases](../../releases)
+2. Download the latest `shulkersorter-<loader>-<version>+mc<range>.jar` matching your loader and Minecraft version (e.g. `shulkersorter-fabric-1.2.2+mc26.4.jar`) from [Releases](../../releases)
 3. Place the JAR in your `.minecraft/mods/` folder
 4. Launch Minecraft
 
 ## Configuration
 
-Configuration is stored in `.minecraft/config/shulkersorter.toml` and can be edited in-game via Mod Menu + YACL.
+Configuration is stored in `.minecraft/config/shulkersorter.toml` and can be edited in-game with YACL (via Mod Menu on Fabric, or the Mods list on NeoForge).
 
 | Setting | Default | Description |
 |---------|---------|-------------|

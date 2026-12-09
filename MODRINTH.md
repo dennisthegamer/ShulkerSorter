@@ -54,7 +54,7 @@ Works in **singleplayer**, **multiplayer survival** (with mod on server), and **
 
 ## Customization
 
-Configure the mod via [Mod Menu](https://modrinth.com/mod/modmenu) + [YACL](https://modrinth.com/mod/yacl), or by editing `.minecraft/config/shulkersorter.toml`:
+Configure the mod in-game with [YACL](https://modrinth.com/mod/yacl) (opened via [Mod Menu](https://modrinth.com/mod/modmenu) on Fabric, or the Mods list on NeoForge), or by editing `.minecraft/config/shulkersorter.toml`:
 
 - Auto-labeling on/off
 - Overflow mode (Fill / Dominant)
@@ -70,22 +70,25 @@ Configure the mod via [Mod Menu](https://modrinth.com/mod/modmenu) + [YACL](http
 
 ## Requirements
 
-- **Fabric:** Fabric Loader, Fabric API, and Architectury API
-- **NeoForge:** NeoForge and Architectury API
-- **YACL** — Optional (for in-game config screen)
-- **Mod Menu** — Optional, Fabric only (for accessing config via mod list)
+There is a separate download for every Minecraft version – pick the file that matches your game version and mod loader.
 
-### Supported Minecraft Versions
+| Minecraft | Fabric | NeoForge | Java |
+|---|:---:|:---:|:---:|
+| 26.4 | ✅ | ✅¹ | 25+ |
+| 26.3 | ✅ | ✅ | 25+ |
+| 26.2 | ✅ | ✅ | 25+ |
+| 26.1 – 26.1.2 | ✅ | 26.1.2 only | 25+ |
+| 1.21.9 – 1.21.11 | ✅ | ✅ | 21+ |
+| 1.21.6 – 1.21.8 | ✅ | ✅ | 21+ |
+| 1.21 – 1.21.5 | ✅ | ✅ | 21+ |
 
-| Branch | Minecraft | Java |
-|--------|-----------|------|
-| mc1.21.5 | 1.21 – 1.21.5 | 21+ |
-| mc1.21.6-1.21.8 | 1.21.6 – 1.21.8 | 21+ |
-| mc1.21.9-1.21.11 | 1.21.9 – 1.21.11 | 21+ |
-| mc26.1 | 26.1+ | 25+ |
-| mc26.2 | 26.2+ | 25+ |
+¹ Requires NeoForge 26.4.0.0-beta or newer.
 
----
+- **Fabric API** – required on Fabric
+- **Architectury API** – required on all versions (both loaders) – use the build for your exact Minecraft version
+- **YACL** (YetAnotherConfigLib) – optional, adds the in-game config screen
+- **Mod Menu** – optional, Fabric only: opens the config screen from the mod list
+- **Server** – singleplayer and multiplayer creative work client-only; for multiplayer survival install it on both client and server
 
 ## How It Works
 

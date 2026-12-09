@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.2.2] - 2026-12-09
+
+### Changed
+- Update to 26.4
+
 ## [1.2.1] - 2026-07-21
 
 ### Changed

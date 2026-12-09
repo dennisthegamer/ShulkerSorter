@@ -29,14 +29,14 @@
 		"shulkersorter.mixins.json"
 	],
 	"depends": {
-		"fabricloader": ">=0.19.5",
-		"minecraft": "~26.3-",
+		"fabricloader": ">=0.20.0",
+		"minecraft": "~26.4-",
 		"java": ">=25",
 		"fabric-api": "*",
-		"architectury": ">=22.0.1"
+		"architectury": ">=23.0.1"
 	},
 	"suggests": {
-		"modmenu": ">=21.0.0-beta.1",
-		"yet_another_config_lib": ">=3.9.6"
+		"modmenu": ">=22.0.0-beta.2",
+		"yet_another_config_lib_v3": ">=3.9.6"
 	}
 }

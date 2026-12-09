@@ -13,25 +13,26 @@ description = '''
 Automatically sorts, merges and labels shulker boxes in your inventory by item category.
 '''
 logoFile = "assets/shulkersorter/icon.png"
+iconFile = "assets/shulkersorter/icon.png"
 
 [[dependencies.shulkersorter]]
 modId = "minecraft"
 type = "required"
-versionRange = "[26.3,26.4)"
+versionRange = "[26.4,26.5)"
 ordering = "NONE"
 side = "BOTH"
 
 [[dependencies.shulkersorter]]
 modId = "neoforge"
 type = "required"
-versionRange = "[26.3.0.0-beta,)"
+versionRange = "[26.4.0.0-beta,)"
 ordering = "NONE"
 side = "BOTH"
 
 [[dependencies.shulkersorter]]
 modId = "architectury"
 type = "required"
-versionRange = "[22.0.1,)"
+versionRange = "[23.0.1,)"
 ordering = "AFTER"
 side = "BOTH"
 
